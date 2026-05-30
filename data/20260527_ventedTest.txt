@@ -1,0 +1,64 @@
+> %Run dataq-pump_current_test.py
+Configuration Sample Rate: 120.0 samples / sec
+DISCOVERED DEVICE: 192.168.0.55 00:1B:81:00:07:20 139 4108 0 0 0  64D9E67B 0 0 2
+Device Model: 4108
+Device Revision: 1.39
+Device Serial: 64D9E67B
+qt.qpa.wayland: Wayland does not support QWindow::requestActivate()
+Count:1 PW(msec):1486.5 Sum(mAhr):0.05918 Current(mA):143.3 CH1(V):1.373 CH2(V):4.189
+Count:2 PW(msec):1474.6 Sum(mAhr):0.06363 Current(mA):155.4 CH1(V):1.463 CH2(V):4.189
+Count:3 PW(msec):1437.0 Sum(mAhr):0.06121 Current(mA):153.3 CH1(V):1.264 CH2(V):4.188
+Count:4 PW(msec):1452.9 Sum(mAhr):0.06058 Current(mA):150.1 CH1(V):1.380 CH2(V):4.188
+Count:5 PW(msec):1461.3 Sum(mAhr):0.05935 Current(mA):146.2 CH1(V):1.673 CH2(V):4.188
+Count:6 PW(msec):1486.1 Sum(mAhr):0.05837 Current(mA):141.4 CH1(V):1.398 CH2(V):4.188
+Count:7 PW(msec):1411.2 Sum(mAhr):0.05268 Current(mA):134.4 CH1(V):1.801 CH2(V):4.188
+Count:8 PW(msec):1436.2 Sum(mAhr):0.05154 Current(mA):129.2 CH1(V):1.453 CH2(V):4.191
+Count:9 PW(msec):1444.3 Sum(mAhr):0.05095 Current(mA):127.0 CH1(V):1.318 CH2(V):4.189
+Count:10 PW(msec):1444.6 Sum(mAhr):0.05038 Current(mA):125.5 CH1(V):1.927 CH2(V):4.189
+Count:11 PW(msec):1427.8 Sum(mAhr):0.09886 Current(mA):249.3 CH1(V):1.133 CH2(V):4.187
+Count:12 PW(msec):1472.5 Sum(mAhr):0.05118 Current(mA):125.1 CH1(V):1.461 CH2(V):4.188
+Count:13 PW(msec):1440.7 Sum(mAhr):0.04965 Current(mA):124.1 CH1(V):1.771 CH2(V):4.188
+Count:14 PW(msec):1394.4 Sum(mAhr):0.04727 Current(mA):122.0 CH1(V):1.851 CH2(V):4.189
+Count:15 PW(msec):1431.2 Sum(mAhr):0.04840 Current(mA):121.7 CH1(V):1.760 CH2(V):4.188
+Count:16 PW(msec):1411.2 Sum(mAhr):0.09782 Current(mA):249.5 CH1(V):1.195 CH2(V):4.188
+Count:17 PW(msec):1422.4 Sum(mAhr):0.04899 Current(mA):124.0 CH1(V):1.676 CH2(V):4.188
+Count:18 PW(msec):1388.9 Sum(mAhr):0.04700 Current(mA):121.8 CH1(V):1.763 CH2(V):4.188
+Count:19 PW(msec):1411.2 Sum(mAhr):0.04782 Current(mA):122.0 CH1(V):1.706 CH2(V):4.189
+Count:20 PW(msec):1344.1 Sum(mAhr):0.04524 Current(mA):121.2 CH1(V):2.114 CH2(V):4.188
+Count:21 PW(msec):1411.1 Sum(mAhr):0.04751 Current(mA):121.2 CH1(V):1.834 CH2(V):4.190
+Count:22 PW(msec):1411.1 Sum(mAhr):0.04749 Current(mA):121.1 CH1(V):1.908 CH2(V):4.189
+Count:23 PW(msec):1419.5 Sum(mAhr):0.04747 Current(mA):120.4 CH1(V):1.998 CH2(V):4.188
+Count:24 PW(msec):1361.1 Sum(mAhr):0.04535 Current(mA):120.0 CH1(V):1.641 CH2(V):4.188
+Count:25 PW(msec):1369.5 Sum(mAhr):0.04573 Current(mA):120.2 CH1(V):2.043 CH2(V):4.189
+Count:26 PW(msec):1352.7 Sum(mAhr):0.04468 Current(mA):118.9 CH1(V):1.745 CH2(V):4.188
+Count:27 PW(msec):1392.8 Sum(mAhr):0.09543 Current(mA):246.7 CH1(V):1.136 CH2(V):4.188
+Count:28 PW(msec):1444.5 Sum(mAhr):0.04880 Current(mA):121.6 CH1(V):1.707 CH2(V):4.188
+Count:29 PW(msec):1427.9 Sum(mAhr):0.04802 Current(mA):121.1 CH1(V):2.014 CH2(V):4.190
+Count:30 PW(msec):1386.3 Sum(mAhr):0.09560 Current(mA):248.2 CH1(V):1.166 CH2(V):4.188
+Count:31 PW(msec):1427.8 Sum(mAhr):0.04856 Current(mA):122.4 CH1(V):1.552 CH2(V):4.189
+Count:32 PW(msec):1419.6 Sum(mAhr):0.04772 Current(mA):121.0 CH1(V):1.781 CH2(V):4.188
+Count:33 PW(msec):1361.0 Sum(mAhr):0.09285 Current(mA):245.6 CH1(V):1.130 CH2(V):4.188
+Count:34 PW(msec):1469.7 Sum(mAhr):0.05072 Current(mA):124.2 CH1(V):1.421 CH2(V):4.188
+Count:35 PW(msec):1411.0 Sum(mAhr):0.04862 Current(mA):124.1 CH1(V):1.676 CH2(V):4.189
+Count:36 PW(msec):1422.8 Sum(mAhr):0.09710 Current(mA):245.7 CH1(V):1.129 CH2(V):4.188
+Count:37 PW(msec):1444.5 Sum(mAhr):0.05018 Current(mA):125.1 CH1(V):1.859 CH2(V):4.184
+Count:38 PW(msec):1402.8 Sum(mAhr):0.04825 Current(mA):123.8 CH1(V):1.650 CH2(V):4.189
+Count:39 PW(msec):1419.5 Sum(mAhr):0.09743 Current(mA):247.1 CH1(V):1.147 CH2(V):4.188
+Count:40 PW(msec):1452.8 Sum(mAhr):0.05035 Current(mA):124.8 CH1(V):1.333 CH2(V):4.188
+Count:41 PW(msec):1402.8 Sum(mAhr):0.09567 Current(mA):245.5 CH1(V):1.125 CH2(V):4.188
+Count:42 PW(msec):1427.9 Sum(mAhr):0.05007 Current(mA):126.2 CH1(V):1.901 CH2(V):4.188
+Count:43 PW(msec):1394.4 Sum(mAhr):0.04793 Current(mA):123.8 CH1(V):1.342 CH2(V):4.184
+Count:44 PW(msec):1436.2 Sum(mAhr):0.10865 Current(mA):272.3 CH1(V):1.124 CH2(V):4.188
+Count:45 PW(msec):1448.2 Sum(mAhr):0.05080 Current(mA):126.3 CH1(V):1.808 CH2(V):4.188
+Count:46 PW(msec):1469.6 Sum(mAhr):0.05194 Current(mA):127.2 CH1(V):1.879 CH2(V):4.188
+Count:47 PW(msec):1461.2 Sum(mAhr):0.05167 Current(mA):127.3 CH1(V):2.041 CH2(V):4.188
+Count:48 PW(msec):1444.5 Sum(mAhr):0.05080 Current(mA):126.6 CH1(V):1.644 CH2(V):4.188
+Count:49 PW(msec):1444.8 Sum(mAhr):0.05075 Current(mA):126.5 CH1(V):1.305 CH2(V):4.190
+Count:50 PW(msec):1411.2 Sum(mAhr):0.09609 Current(mA):245.1 CH1(V):1.125 CH2(V):4.188
+Count:51 PW(msec):1452.9 Sum(mAhr):0.02651 Current(mA):65.7 CH1(V):3.219 CH2(V):4.190
+Count:52 PW(msec):1324.0 Sum(mAhr):0.02095 Current(mA):57.0 CH1(V):3.466 CH2(V):4.189
+Count:53 PW(msec):1311.0 Sum(mAhr):0.02353 Current(mA):64.6 CH1(V):2.752 CH2(V):4.189
+Count:54 PW(msec):1402.8 Sum(mAhr):0.05540 Current(mA):142.2 CH1(V):1.344 CH2(V):4.189
+Count:55 PW(msec):1369.4 Sum(mAhr):0.09335 Current(mA):245.4 CH1(V):1.153 CH2(V):4.188
+Count:56 PW(msec):1327.6 Sum(mAhr):0.08953 Current(mA):242.8 CH1(V):1.128 CH2(V):4.188
+Count:57 PW(msec):1194.1 Sum(mAhr):0.08040 Current(mA):242.4 CH1(V):1.137 CH2(V):4.188
