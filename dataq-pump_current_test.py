@@ -330,7 +330,7 @@ class DataQ():
             pulseWidth= 1000*(current_time-self.startPulseTime)
             currentSum_mAhr=self.currentSum*pulseWidth/self.sampleCount/3600/1000
             averageCurrent_mA=self.currentSum/self.sampleCount
-            print (f"Count:{self.pumpCount} PW(msec):{pulseWidth:.1f} Sum(mAhr):{currentSum_mAhr:.5f} Current(mA):{averageCurrent_mA:.1f} CH1(V):{v1:.3f} CH2(V):{v2:.3f}")
+            print (f"Count:{self.pumpCount} PW(msec):{pulseWidth:.1f} Sum(mAhr):{currentSum_mAhr:.5f} Current(mA):{averageCurrent_mA:.1f} CH1(V):{v1:.3f} CH2(V):{v2:.3f} CH3(V):{v3:.3f} CH4(V):{v4:.3f}")
         self.v3mV_prev = v3mV
 
         if self.adc_func:
